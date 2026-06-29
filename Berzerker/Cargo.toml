@@ -1,0 +1,9 @@
+[package]
+name = "Berzerker"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sysinfo = "0.39.2"
+tokio = "1.52.3"
+tokio-tungstenite = "0.29.0"
